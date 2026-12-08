@@ -166,7 +166,7 @@ Ayrıntı: [13](13-hibrit-getirme.md). Deneyler ve yeni ölçümler ertelendi.
 - [x] D4: EVREN'deki başka bir sohbet modeliyle karşılaştırma (10 Kasım, yalnız sentez; deepseek kalır, [D4](deneyler/D4-model.md))
 - [x] ~~D5 (isteğe bağlı): yerel açık model (Gemma, Qwen)~~ yapılmayacak ([15](15-kalan-isler-plani.md) K8)
 - [x] Son README: kurulum, mimari özeti, ölçüm tablosu, öğrendiklerim (7 Kasım; öğrendiklerin ayrıntısı [14](14-ders-notu.md), bölüm 11)
-- [ ] `v1.0` etiketi ve push (kullanıcı; [17](17-kapanis-plani.md) K6)
+- [x] `v1.0` etiketi ve push (21 Kasım; [17](17-kapanis-plani.md) K6)
 
 ## İsteğe bağlı devam (Ocak sonrası)
 

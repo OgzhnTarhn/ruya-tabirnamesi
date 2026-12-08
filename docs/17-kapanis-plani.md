@@ -46,7 +46,7 @@ Recall@5 LLM hakemin etiketiyle; süre hedefin çok üstünde; bir çeviri hatas
 
 ## 3. İş sırası
 
-**Durum (21 Kasım):** K1–K5 bitti; kalan yalnız K6 (`v1.0` etiketi ve push, kullanıcı).
+**Durum (21 Kasım):** K1–K6 bitti; `v1.0` etiketlendi ve GitHub'a gönderildi. Plan kapandı.
 
 | # | İş | Yapan | Çıktı |
 |---|---|---|---|
