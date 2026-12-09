@@ -370,8 +370,8 @@
   "asama": "Aşama 1",
   "baslik": "Aşama 1: Boru hattı (adım 1–3)",
   "gorev": "Test setindeki beklenen_maddeler alanlarını doldur (isteğe bağlı: data/deneyler/getirme/etiketler.md işaretlenirse; şimdilik LLM hakemin gümüş etiketi kullanıldı)",
-  "durum": "suruyor",
-  "durum_etiket": "Sürüyor"
+  "durum": "gecikti",
+  "durum_etiket": "Gecikti"
  },
  {
   "id": "h05-01",
@@ -776,8 +776,8 @@
   "bitis": "2027-01-17",
   "asama": "Aşama 4",
   "baslik": "Aşama 4: Deney ve kapanış",
-  "gorev": "v1.0 etiketi ve push (kullanıcı; 17 K6)",
-  "durum": "bekliyor",
-  "durum_etiket": "Bekliyor"
+  "gorev": "v1.0 etiketi ve push (21 Kasım; 17 K6)",
+  "durum": "tamam",
+  "durum_etiket": "Tamam"
  }
 ]

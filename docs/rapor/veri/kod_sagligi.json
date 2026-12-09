@@ -42,5 +42,16 @@
   "iskelet_islev": 0,
   "tamam_gorev": 66,
   "toplam_gorev": 71
+ },
+ {
+  "tarih": "2026-12-09",
+  "commit_sayisi": 210,
+  "gecen_test": 888,
+  "atlanan_test": 2,
+  "basarisiz_test": 0,
+  "hazir_islev": 113,
+  "iskelet_islev": 0,
+  "tamam_gorev": 67,
+  "toplam_gorev": 71
  }
 ]
